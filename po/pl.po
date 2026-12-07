@@ -1,0 +1,258 @@
+# Polish translation for Bazzite Logo Menu.
+# Copyright (C) 2026 Aryan Kaushik (Aryan20)
+# This file is distributed under the same license as the Logo Menu package.
+# Kamil Maciąg <kamil.maciag@outlook.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Logo Menu 35\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-30 20:58-0700\n"
+"PO-Revision-Date: 2026-12-02 01:48+0000\n"
+"Last-Translator: Kamil Maciąg <kamil.maciag@outlook.com>\n"
+"Language-Team: Polish\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
+
+#: extension.js:92
+msgid "Activities"
+msgstr "Podgląd"
+
+#: extension.js:94
+msgid "App Grid"
+msgstr "Siatka aplikacji"
+
+#: extension.js:95
+msgid "Files"
+msgstr "Pliki"
+
+#: extension.js:99
+msgid "Steam"
+msgstr "Steam"
+
+#: extension.js:101
+msgid "Lutris"
+msgstr "Lutris"
+
+#: extension.js:103
+msgid "Return to Gaming Mode"
+msgstr "Powrót do trybu gry"
+
+#: extension.js:109
+msgid "Bazaar"
+msgstr "Bazaar"
+
+#: extension.js:112
+msgid "Warehouse"
+msgstr "Warehouse"
+
+#: extension.js:114
+msgid "Extension Manager"
+msgstr "Menedżer rozszerzeń"
+
+#: extension.js:118
+msgid "Mission Center"
+msgstr "Mission Center"
+
+#: extension.js:119 PrefsLib/adw.js:294
+msgid "Terminal"
+msgstr "Terminal"
+
+#: extension.js:121
+msgid "DistroShelf"
+msgstr "DistroShelf"
+
+#: extension.js:125
+msgid "Force Quit App"
+msgstr "Wymuś zakończenie aplikacji"
+
+#: extension.js:130
+msgid "Sleep"
+msgstr "Uśpij"
+
+#: extension.js:131
+msgid "Restart..."
+msgstr "Uruchom ponownie..."
+
+#: extension.js:132
+msgid "Shut Down..."
+msgstr "Wyłącz..."
+
+#: extension.js:136 extension.js:142
+msgid "Lock Screen"
+msgstr "Zablokuj ekran"
+
+#: extension.js:146
+msgid "System Update"
+msgstr "Aktualizacja systemu"
+
+#: extension.js:147
+msgid "About My System"
+msgstr "O tym systemie"
+
+#: PrefsLib/adw.js:36
+msgid "Icon"
+msgstr "Ikona"
+
+#: PrefsLib/adw.js:41
+msgid "Symbolic Icons"
+msgstr "Ikony symboliczne"
+
+#: PrefsLib/adw.js:45
+msgid "Coloured Icons"
+msgstr "Ikony kolorowe"
+
+#: PrefsLib/adw.js:49
+msgid "Icon Settings"
+msgstr "Ustawienia ikony"
+
+#: PrefsLib/adw.js:123
+msgid "Icon Size"
+msgstr "Rozmiar ikony"
+
+#: PrefsLib/adw.js:156
+msgid "Use Custom Icon"
+msgstr "Użyj własnej ikony"
+
+#: PrefsLib/adw.js:170
+msgid "Selected Icon"
+msgstr "Wybrana ikona"
+
+#: PrefsLib/adw.js:195
+msgid "Select a Custom Icon"
+msgstr "Wybierz własną ikonę"
+
+#: PrefsLib/adw.js:233
+msgid "Other Options"
+msgstr "Pozostałe opcje"
+
+#: PrefsLib/adw.js:238
+msgid "Change Defaults"
+msgstr "Zmień domyślne"
+
+#: PrefsLib/adw.js:242
+msgid "Show/Hide Options"
+msgstr "Pokaż/ukryj opcje"
+
+#: PrefsLib/adw.js:246
+msgid "Top Panel Options"
+msgstr "Opcje górnego panelu"
+
+#: PrefsLib/adw.js:254
+msgid "Icon Click Type to open Activities"
+msgstr "Kliknięcie ikony otwierające Podgląd"
+
+#: PrefsLib/adw.js:260
+msgid "Left Click "
+msgstr "Lewy przycisk myszy"
+
+#: PrefsLib/adw.js:261
+msgid "Middle Click "
+msgstr "Środkowy przycisk myszy"
+
+#: PrefsLib/adw.js:262
+msgid "Right Click "
+msgstr "Prawy przycisk myszy"
+
+#: PrefsLib/adw.js:275
+msgid "Preferred Extensions Application"
+msgstr "Preferowana aplikacja do rozszerzeń"
+
+#: PrefsLib/adw.js:281
+msgid "GNOME Extensions"
+msgstr "Rozszerzenia GNOME"
+
+#: PrefsLib/adw.js:282
+msgid "Extensions Manager"
+msgstr "Menedżer rozszerzeń"
+
+#: PrefsLib/adw.js:314
+msgid "Software Center"
+msgstr "Centrum oprogramowania"
+
+#: PrefsLib/adw.js:332
+msgid "System Monitor"
+msgstr "Monitor systemu"
+
+#: PrefsLib/adw.js:350
+msgid "Enable Power Options"
+msgstr "Włącz opcje zasilania"
+
+#: PrefsLib/adw.js:365
+msgid "Enable Return to Gamemode Option"
+msgstr "Włącz opcję „Powrót do trybu gry”"
+
+#: PrefsLib/adw.js:380
+msgid "Hide Force Quit option"
+msgstr "Ukryj opcję „Wymuś zakończenie aplikacji”"
+
+#: PrefsLib/adw.js:397
+msgid "Show Lock Screen option"
+msgstr "Pokaż opcję „Zablokuj ekran”"
+
+#: PrefsLib/adw.js:413
+msgid "Hide Software Centre option"
+msgstr "Ukryj opcję Centrum oprogramowania"
+
+#: PrefsLib/adw.js:429
+msgid "Show Activities Button"
+msgstr "Pokaż przycisk Podgląd"
+
+#: PrefsLib/adw.js:445
+msgid "Hide Icon Shadow"
+msgstr "Ukryj cień ikony"
+
+#: PrefsLib/adw.js:461
+msgid "Show Lutris option"
+msgstr "Pokaż opcję Lutris"
+
+#: PrefsLib/adw.js:477
+msgid "Show Steam option"
+msgstr "Pokaż opcję Steam"
+
+#: PrefsLib/adw.js:523 PrefsLib/adw.js:528
+msgid "About"
+msgstr "O rozszerzeniu"
+
+#: PrefsLib/adw.js:552
+msgid "Logo Menu"
+msgstr "Logo Menu"
+
+#: PrefsLib/adw.js:559
+msgid "Quick access menu for GNOME"
+msgstr "Menu szybkiego dostępu dla GNOME"
+
+#: PrefsLib/adw.js:576
+msgid "Logo Menu Version"
+msgstr "Wersja Logo Menu"
+
+#: PrefsLib/adw.js:588
+msgid "GNOME Version"
+msgstr "Wersja GNOME"
+
+#: PrefsLib/adw.js:595
+msgid "Created with love by"
+msgstr "Stworzone z miłością przez"
+
+#: PrefsLib/adw.js:602
+msgid "Matrix/Element room"
+msgstr "Pokój Matrix/Element"
+
+#: PrefsLib/adw.js:618
+msgid "Contributors"
+msgstr "Współtwórcy"
+
+#: PrefsLib/adw.js:635
+msgid "This program comes with absolutely no warranty."
+msgstr "Ten program nie jest objęty żadną gwarancją."
+
+#: PrefsLib/adw.js:636
+#, javascript-format
+msgid "See the %sGNU General Public License, version 2 or later%s for details."
+msgstr ""
+"Szczegółowe informacje zawiera %sPowszechna Licencja Publiczna GNU w wersji 2 "
+"lub nowszej%s."
