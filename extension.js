@@ -194,7 +194,9 @@ class LogoMenuMenuButton extends PanelMenu.Button {
     }
 
     _returnToGamingMode() {
-        Util.spawn(['steamosctl', 'switch-to-game-mode']);
+        // Delay briefly so gnome-shell's transient .scope unit finishes starting
+        // before steamosctl requests graphical-session.target/stop.
+        Util.spawn(['bash', '-c', 'sleep 0.5 && exec steamosctl switch-to-game-mode']);
     }
 	
     _logOut() {
